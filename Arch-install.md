@@ -129,9 +129,9 @@ lsblk -f
 I'm using `/dev/sda2` cause that's my root partition. `/dev/sda1` is the EFI and `/dev/sda4` is my home.
 ```bash
 mount /dev/sda2 /mnt
-mkdir /mnt/efi
+mkdir /mnt/boot/efi
 mkdir /mnt/home
-mount /dev/sda1 /mnt/efi
+mount /dev/sda1 /mnt/boot/efi
 mount /dev/sda4 /mnt/home
 ```
 
@@ -182,6 +182,22 @@ vim /etc/hosts
 **IMPORTANT**  
 ```
 passwd
+```
+
+### Bootloader
+```
+pacman -S grub efibootmgr
+grub-install --target=x86_64-efi /dev/sda
+```
+
+### Microcode
+AMD:
+```
+pacman -S amd-ucode
+```
+INTEL:
+```
+pacman -S intel-ucode
 ```
 
 # Install
