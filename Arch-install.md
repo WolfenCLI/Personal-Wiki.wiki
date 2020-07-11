@@ -200,6 +200,13 @@ INTEL:
 pacman -S intel-ucode
 ```
 
+```
+grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+### Done!
+Now press `ctrl + d` to exit the chroot and type `reboot`
+
 # Install
 TODO
 
