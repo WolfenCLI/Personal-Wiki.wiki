@@ -3,7 +3,25 @@ For the Ansible installation, you need to first manually do the setup and then u
 This guide mostly follows the [official wiki's guide](https://wiki.archlinux.org/index.php/Installation_guide).
 
 # Setup
-TODO
+Start the Bootable drive and select the first option:  
+![Bootloader](https://i.imgur.com/mlwzBcv.png)  
+It should boot to this screen:  
+![boot Screen](https://i.imgur.com/ShI8f2X.png)  
+
+### Keyboard configuration
+You can list all the keyboard keymap by using
+```
+ls /usr/share/kbd/keymaps/**/*.map.gz
+```
+And select one with:
+```
+loadkeys de-latin1
+```
+### Verify UEFI Bios
+```
+ls /sys/firmware/efi/efivars
+```
+If the command return no error, you can use the UEFI install
 
 # Install
 TODO
