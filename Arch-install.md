@@ -10,16 +10,16 @@ It should boot to this screen:
 
 ### Keyboard configuration
 You can list all the keyboard keymap by using
-```
+```bash
 ls /usr/share/kbd/keymaps/**/*.map.gz
 ```
 And select one with:
-```
+```bash
 loadkeys de-latin1
 ```
 
 ### Verify UEFI Bios
-```
+```bash
 ls /sys/firmware/efi/efivars
 ```
 If the command return no error, you can use the UEFI install
@@ -27,12 +27,12 @@ If the command return no error, you can use the UEFI install
 ### Internet
 #### Desktop
 If you're on a desktop, check if you're connected by running
-```
+```bash
 ip a
 ```
 #### Laptop
 If you're on a laptop and need wifi, use `iwctl` [link](https://wiki.archlinux.org/index.php/Iwd#iwctl)
-```
+```bash
 iwctl
 device list
 station list
