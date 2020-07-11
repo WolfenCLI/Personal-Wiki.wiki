@@ -58,12 +58,55 @@ fdisk -l
 ```
 Note the one you want to install Arch to (`/dev/sda` for example, without any number at the end).  
 My setup will use the following partitions:  
+
 | Mount Point | Partition | Type                 | File System | Suggested Size |
 |-------------|-----------|----------------------|-------------|----------------|
 | /efi        | /dev/sda1 | EFI System Partition | FAT32       | 260 MiB        |
 | /           | /dev/sda2 | Linux x86-64 root    | btrfs       | 23-32 GiB      |
 | [SWAP]      | /dev/sda3 | Linux Swap           |             | > 512 MiB      |
 | /home       | /dev/sda4 | Linux /home          | EXT4        | The rest       |
+
+```bash
+fdisk /dev/sda  # WARNING: use the correct drive
+p  # prints the partition table
+g  # creates a new GPT
+n  # new partition
+<Enter>  # Partition number 1, automatically filled in
+<Enter>  # Start sector as soon as possible
++260M  # Dimension 260 MiB
+t  # Change partition type
+1  # Output should be: Changed type of partition 'Linux filesystem' to 'EFI System'
+
+n
+<Enter>
+<Enter>
++32G
+t
+2  # This time we need to select the partition number. you can see the partition number from the end of 'sdaX' from command p (X is the number)
+24
+
+n
+<Enter>
+<Enter>
++8G  # I usually make as much Swap as RAM in the system except from > 8GB RAM I always set 8GB Swap
+t
+3
+19
+
+n
+<Enter>
+<Enter>
+<Enter>
+t
+4
+28
+```
+
+Now, after giving the command `p` it should look something like this:
+![partitions](https://i.imgur.com/lJ8qIZE.png)
+
+If it's correct, go ahead and give the `w` command to write the changes on disk.  
+You can confirm the changes by executing `fdisk -l` again.  
 
 # Install
 TODO
