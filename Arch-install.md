@@ -126,9 +126,62 @@ lsblk -f
 ![file systems](https://i.imgur.com/C9ZApwr.png)
 
 ### Mounting
-I'm using `/dev/sda2` cause that's my root partition.
+I'm using `/dev/sda2` cause that's my root partition. `/dev/sda1` is the EFI and `/dev/sda4` is my home.
 ```bash
 mount /dev/sda2 /mnt
+mkdir /mnt/efi
+mkdir /mnt/home
+mount /dev/sda1 /mnt/efi
+mount /dev/sda4 /mnt/home
+```
+
+### Installing on Drive
+```
+pacstrap /mnt base linux linux-firmware vim wpa_suppicant iw nano ifplugd sudo zsh man-db man-pages texinfo
+genfstab -U /mnt >> /mnt/etc/fstab
+```
+
+### CHROOT and configuration
+```
+arch-chroot /mnt
+```
+
+#### Time zone
+```
+ln -sf /usr/share/zoneinfo/Europe/Rome /etc/localtime
+hwclock --systohc
+```
+
+#### Localization
+```
+vim /etc/locale.gen
+```
+Uncomment `en_US.UTF-8 UTF-8`  
+
+Then write `LANG=en_US.UTF-8` into:
+```
+vim /etc/locale.conf
+```
+I USE THE US LAYOUT ON ALL MY KEYBOARDS
+
+#### Hostname
+change "wolfencli" to your hostname
+```
+echo "wolfencli" > /etc/hostname
+```
+```
+vim /etc/hosts
+
+# ADD THE FOLLOWING TO THE FILE
+127.0.0.1	localhost
+::1		localhost
+192.168.0.105	wolfencli.wolfen wolfencli
+```
+
+#### Root password
+**IMPORTANT**  
+```
+passwd
 ```
 
 # Install
