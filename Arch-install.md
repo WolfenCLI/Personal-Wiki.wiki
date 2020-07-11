@@ -108,6 +108,29 @@ Now, after giving the command `p` it should look something like this:
 If it's correct, go ahead and give the `w` command to write the changes on disk.  
 You can confirm the changes by executing `fdisk -l` again.  
 
+### Formatting
+Assuming you have the same partitions as the example above
+
+```bash
+mkfs.fat -F32 /dev/sda1
+mkfs.btrfs /dev/sda2
+mkswap /dev/sda3
+swapon /dev/sda3
+mkfs.ext4 /dev/sda4
+```
+
+To check use
+```bash
+lsblk -f
+```
+![file systems](https://i.imgur.com/C9ZApwr.png)
+
+### Mounting
+I'm using `/dev/sda2` cause that's my root partition.
+```bash
+mount /dev/sda2 /mnt
+```
+
 # Install
 TODO
 
