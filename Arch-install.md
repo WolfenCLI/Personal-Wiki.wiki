@@ -4,7 +4,7 @@ This guide mostly follows the [official wiki's guide](https://wiki.archlinux.org
 
 Table of content
   * [Setup](#setup)
-  * [Installation](#installation)
+  * [Install](#install)
   * [Ansible](#ansible)
 
 # Setup
