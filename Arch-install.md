@@ -44,6 +44,27 @@ station <wlan card> connect <SSID>
 At the end, try pinging anything, it should answer back:  
 ![ping test](https://i.imgur.com/cqC6Ae0.png)
 
+### NTP
+Network Time Protocol
+```
+timedatectl set-ntp true
+```
+
+### Partitions
+I'm gonna assume Arch is going to be the only operating system on the hard drive, if not you will have to skip re-creating a whole partition table and edit the current one you have.  
+List all drives:
+```bash
+fdisk -l
+```
+Note the one you want to install Arch to (`/dev/sda` for example, without any number at the end).  
+My setup will use the following partitions:  
+| Mount Point | Partition | Type                 | File System | Suggested Size |
+|-------------|-----------|----------------------|-------------|----------------|
+| /efi        | /dev/sda1 | EFI System Partition | FAT32       | 260 MiB        |
+| /           | /dev/sda2 | Linux x86-64 root    | btrfs       | 23-32 GiB      |
+| [SWAP]      | /dev/sda3 | Linux Swap           |             | > 512 MiB      |
+| /home       | /dev/sda4 | Linux /home          | EXT4        | The rest       |
+
 # Install
 TODO
 
