@@ -4,7 +4,7 @@ This guide mostly follows the [official wiki's guide](https://wiki.archlinux.org
 
 # Setup
 Start the Bootable drive and select the first option:  
-![Bootloader](https://i.imgur.com/mlwzBcv.png)  
+![Bootloader](https://i.imgur.com/LMrdO1F.png)  
 It should boot to this screen:  
 ![boot Screen](https://i.imgur.com/ShI8f2X.png)  
 
@@ -17,11 +17,32 @@ And select one with:
 ```
 loadkeys de-latin1
 ```
+
 ### Verify UEFI Bios
 ```
 ls /sys/firmware/efi/efivars
 ```
 If the command return no error, you can use the UEFI install
+
+### Internet
+#### Desktop
+If you're on a desktop, check if you're connected by running
+```
+ip a
+```
+#### Laptop
+If you're on a laptop and need wifi, use `iwctl` [link](https://wiki.archlinux.org/index.php/Iwd#iwctl)
+```
+iwctl
+device list
+station list
+station <wlan card> scan
+station <wlan card> get-networks
+station <wlan card> connect <SSID>
+```
+
+At the end, try pinging anything, it should answer back:  
+![ping test](https://i.imgur.com/cqC6Ae0.png)
 
 # Install
 TODO
