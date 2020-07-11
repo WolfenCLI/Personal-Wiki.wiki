@@ -213,7 +213,27 @@ grub-mkconfig -o /boot/grub/grub.cfg
 Now press `ctrl + d` to exit the chroot and type `reboot`
 
 # Install
-TODO
+Login as `root` using the password you set up earlier at the `Root password` step
+
+#### Change root shell to zsh (Optional)
+```
+chsh -s /bin/zsh
+```
+you will have to login again to see the changes
+
+### User creation
+```
+useradd -m -s /bin/zsh -U wolfencli
+passwd wolfencli
+```
+Now you can press `ctrl + d` to exit from root and login as `wolfencli`.  
+If you've installed and set `zsh` as shell you will be asked to make a choice, press `0`
+
+### Sudoers configuration
+```
+vim /etc/sudoers
+```
+Scroll until you find `root ALL=(ALL) ALL` (or `/root` to search on vim) and copy the line putting your username instead of root
 
 # Ansible
 TODO
