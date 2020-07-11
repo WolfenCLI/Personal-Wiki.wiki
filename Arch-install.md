@@ -209,6 +209,11 @@ pacman -S intel-ucode
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
+### Prepare Desktop Environment
+```
+pacman -S xorg xfce
+```
+
 ### Done!
 Now press `ctrl + d` to exit the chroot and type `reboot`
 
