@@ -212,7 +212,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ### Prepare Desktop Environment
 ```
-pacman -S xorg xfce4 awesome
+pacman -S xorg xfce4 awesome lightdm
 ```
 
 ### Done!
@@ -237,9 +237,14 @@ If you've installed and set `zsh` as shell you will be asked to make a choice, p
 
 ### Sudoers configuration
 ```
-vim /etc/sudoers
+sudo vim /etc/sudoers
 ```
 Scroll until you find `root ALL=(ALL) ALL` (or `/root` to search on vim) and copy the line putting your username instead of root
+
+### Activate Services
+```
+sudo systemctl enable NetworkManager
+```
 
 # Ansible
 TODO
