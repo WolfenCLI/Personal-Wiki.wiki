@@ -212,7 +212,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ### Prepare Desktop Environment
 ```
-pacman -S xorg xfce
+pacman -S xorg xfce4 awesome
 ```
 
 ### Done!
