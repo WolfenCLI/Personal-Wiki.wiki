@@ -247,6 +247,11 @@ sudo systemctl enable NetworkManager
 sudo systemctl enable lightdm
 ```
 
+### Packages to install
+```
+sudo pacman -S wget firefox
+```
+
 ### Configure AwesomeWM
 While logged in as your user  
 From [The official Arch wiki](https://wiki.archlinux.org/index.php/Awesome#Configuration)
@@ -271,7 +276,17 @@ function run {
 # Add "run <program> <arguments>" for autostart
 ```
 
-### 
+### Theming AwesomeWM
+Thanks to [My first Awesome](https://awesomewm.org/doc/api/documentation/07-my-first-awesome.md.html)
+```
+cp /usr/share/awesome/themes/default/theme.lua ~/.config/awesome/
+```
+
+#### Wallpaper
+theme.wallpaper = "/home/wolfencli/Images/background.jpg"
+
+### Or use dotfiles
+
 
 # Ansible
 TODO
