@@ -254,6 +254,21 @@ From [The official Arch wiki](https://wiki.archlinux.org/index.php/Awesome#Confi
 mkdir -p ~/.config/awesome/
 cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
 vim ~/.config/awesome/rc.lua
+touch ~/.config/awesome/autorun.sh
+chmod +x ~/.config/awesome/autorun.sh
+```
+Open `autorun.sh` and add:
+```
+#!/usr/bin/env bash
+
+function run {
+  if ! pgrep -f $1 ;
+  then
+    $@&
+  fi
+}
+
+# Add "run <program> <arguments>" for autostart
 ```
 
 ### 
