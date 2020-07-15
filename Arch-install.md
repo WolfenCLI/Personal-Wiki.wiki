@@ -244,7 +244,19 @@ Scroll until you find `root ALL=(ALL) ALL` (or `/root` to search on vim) and cop
 ### Activate Services
 ```
 sudo systemctl enable NetworkManager
+sudo systemctl enable lightdm
 ```
+
+### Configure AwesomeWM
+While logged in as your user  
+From [The official Arch wiki](https://wiki.archlinux.org/index.php/Awesome#Configuration)
+```
+mkdir -p ~/.config/awesome/
+cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
+vim ~/.config/awesome/rc.lua
+```
+
+### 
 
 # Ansible
 TODO
