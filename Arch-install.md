@@ -212,7 +212,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ### Prepare Desktop Environment
 ```
-pacman -S xorg xfce4 awesome lightdm
+pacman -S xorg xfce4 awesome lightdm lightdm-gtk-greeter xterm
 ```
 
 ### Done!
