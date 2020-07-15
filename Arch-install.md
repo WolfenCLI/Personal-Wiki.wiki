@@ -134,6 +134,7 @@ lsblk -f
 I'm using `/dev/sda2` cause that's my root partition. `/dev/sda1` is the EFI and `/dev/sda4` is my home.
 ```bash
 mount /dev/sda2 /mnt
+mkdir /mnt/boot
 mkdir /mnt/boot/efi
 mkdir /mnt/home
 mount /dev/sda1 /mnt/boot/efi
