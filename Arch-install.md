@@ -210,6 +210,16 @@ pacman -S intel-ucode
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
+### Video drivers
+Choose one from
+```
+xf86-video-amdgpu
+xf86-video-ati
+xf86-video-intel
+xf86-video-vmware
+nvidia
+```
+
 ### Prepare Desktop Environment
 ```
 pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom
