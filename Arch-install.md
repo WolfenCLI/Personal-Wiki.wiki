@@ -143,7 +143,7 @@ mount /dev/sda4 /mnt/home
 
 ### Installing on Drive
 ```
-pacstrap /mnt base base-devel linux linux-firmware vim nano sudo zsh man-db man-pages texinfo wpa_supplicant wireless_tools networkmanager
+pacstrap /mnt base base-devel linux linux-firmware vim nano sudo zsh man-db man-pages texinfo wpa_supplicant wireless_tools networkmanager gcc make
 genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
