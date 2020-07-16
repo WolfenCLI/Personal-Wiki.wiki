@@ -143,7 +143,7 @@ mount /dev/sda4 /mnt/home
 
 ### Installing on Drive
 ```
-pacstrap /mnt base linux linux-firmware vim nano sudo zsh man-db man-pages texinfo wpa_supplicant wireless_tools networkmanager
+pacstrap /mnt base base-devel linux linux-firmware vim nano sudo zsh man-db man-pages texinfo wpa_supplicant wireless_tools networkmanager
 genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
@@ -212,7 +212,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ### Prepare Desktop Environment
 ```
-pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm
+pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom
 ```
 
 ### Done!
