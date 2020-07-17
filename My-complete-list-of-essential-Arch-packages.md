@@ -33,7 +33,7 @@ xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom
 
 # Tools
 ```
-zsh gcc make tmux
+zsh gcc make tmux yay
 ```
 
 # Every day software
