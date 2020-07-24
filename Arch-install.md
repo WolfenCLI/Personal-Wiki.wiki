@@ -231,6 +231,17 @@ sudo pacman -S alsa-utils alsa-plugins alsa-lib
 sudo pacman -S pulseaudio
 ```
 
+### For laptops
+#### Battery
+```
+sudo pacman -S acpi
+```
+
+#### Screen backlight
+```
+sudo pacman -S xbacklight
+```
+
 ### Done!
 Now press `ctrl + d` to exit the chroot and type `reboot`
 
@@ -265,10 +276,7 @@ sudo systemctl enable lightdm
 
 ### Packages to install
 ```
-sudo pacman -S wget firefox acpi
-```
-```
-sudo systemctl enable acpid
+sudo pacman -S wget firefox
 ```
 
 ### Configure AwesomeWM
