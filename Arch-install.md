@@ -225,6 +225,12 @@ nvidia
 pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom
 ```
 
+### Get Audio working
+```
+sudo pacman -S alsa-utils
+sudo pacman -S pulseaudio
+```
+
 ### Done!
 Now press `ctrl + d` to exit the chroot and type `reboot`
 
