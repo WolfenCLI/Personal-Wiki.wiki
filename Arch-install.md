@@ -267,6 +267,9 @@ sudo systemctl enable lightdm
 ```
 sudo pacman -S wget firefox acpi
 ```
+```
+sudo systemctl enable acpid
+```
 
 ### Configure AwesomeWM
 While logged in as your user  
