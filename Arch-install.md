@@ -265,7 +265,7 @@ sudo systemctl enable lightdm
 
 ### Packages to install
 ```
-sudo pacman -S wget firefox
+sudo pacman -S wget firefox acpi
 ```
 
 ### Configure AwesomeWM
