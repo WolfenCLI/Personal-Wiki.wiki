@@ -227,7 +227,7 @@ pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm pic
 
 ### Get Audio working
 ```
-sudo pacman -S alsa-utils
+sudo pacman -S alsa-utils alsa-plugins alsa-lib
 sudo pacman -S pulseaudio
 ```
 
