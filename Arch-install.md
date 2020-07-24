@@ -239,7 +239,7 @@ sudo pacman -S acpi
 
 #### Screen backlight
 ```
-sudo pacman -S xbacklight
+sudo pacman -S light
 ```
 
 ### Done!
