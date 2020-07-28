@@ -222,7 +222,7 @@ nvidia
 
 ### Prepare Desktop Environment
 ```
-pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom
+pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom rxvt-unicode
 ```
 
 ### Get Audio working
