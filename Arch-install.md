@@ -294,6 +294,13 @@ wpa_supplicant -B -i <interface> -c /etc/wpa_supplicant/wpa_supplicant.conf
 Connect using:
 ```
 wpa_cli
+scan
+scan_results
+add_network
+# should return: 0
+set_network 0 ssid "MYSSID"
+set_network 0 psk "passphrase"
+enable_network 0
 ```
 
 ### Packages to install
