@@ -242,6 +242,7 @@ sudo pacman -S acpi
 ```
 sudo pacman -S light
 ```
+Add then your future users to the `video` group
 
 ### Done!
 Now press `ctrl + d` to exit the chroot and type `reboot`
