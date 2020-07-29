@@ -165,9 +165,15 @@ vim /etc/locale.gen
 ```
 Uncomment `en_US.UTF-8 UTF-8`  
 
-Then write `LANG=en_US.UTF-8` into:
+open `/etc/locale.conf` and write:
 ```
-vim /etc/locale.conf
+LANG=en_US.UTF-8
+LANGUAGE=en_GB:en
+LC_TIME=en_US.UTF-8
+LC_MESSAGES=en_US.UTF-8
+```
+
+```
 locale-gen
 ```
 I USE THE US LAYOUT ON ALL MY KEYBOARDS
@@ -241,12 +247,12 @@ sudo pacman -S pulseaudio
 ### For laptops
 #### Battery
 ```
-sudo pacman -S acpi
+pacman -S acpi
 ```
 
 #### Screen backlight
 ```
-sudo pacman -S light
+pacman -S light
 ```
 Add then your future users to the `video` group
 
