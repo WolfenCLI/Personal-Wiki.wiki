@@ -161,6 +161,7 @@ hwclock --systohc
 #### Localization
 ```
 vim /etc/locale.gen
+locale-gen
 ```
 Uncomment `en_US.UTF-8 UTF-8`  
 
