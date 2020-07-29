@@ -286,7 +286,8 @@ update_config=1
 
 Then run:
 ```
-wpa_supplicant -B -i _interface_ -c /etc/wpa_supplicant/wpa_supplicant.conf
+sudo usermod -aG wheel <user>
+wpa_supplicant -B -i <interface> -c /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
 Connect using:
