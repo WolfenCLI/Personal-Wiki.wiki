@@ -247,7 +247,7 @@ sudo pacman -S pulseaudio
 ### For laptops
 #### Battery
 ```
-pacman -S acpi
+pacman -S acpi acpid
 ```
 
 #### Screen backlight
