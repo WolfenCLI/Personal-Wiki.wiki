@@ -309,6 +309,7 @@ Section "InputClass"
     Option "Tapping" "on"
 EndSection
 ```
+`libinput(4)`
 
 # Ansible
 TODO
