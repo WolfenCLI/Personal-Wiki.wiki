@@ -294,7 +294,7 @@ sudo systemctl enable wpa_supplicant
 
 Connect using:
 ```
-wpa_cli -i <interface>
+sudo wpa_cli -i <interface>
 scan
 scan_results
 add_network
