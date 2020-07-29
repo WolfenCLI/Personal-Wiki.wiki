@@ -290,33 +290,8 @@ sudo systemctl enable lightdm
 ```
 
 ### Wifi
-~~edit `/etc/wpa_supplicant/wpa_supplicant.conf` with:~~
 ```
-ctrl_interface=/run/wpa_supplicant
-ctrl_interface_group=wheel
-update_config=1
-```
-
-~~Then run:~~
-```
-# sudo usermod -aG wheel <user>
-# wpa_supplicant -B -i <interface> -c /etc/wpa_supplicant/wpa_supplicant.conf
-# sudo systemctl enable wpa_supplicant
-```
-
-Connect using:
-```
-wifi-menu
-# sudo wpa_cli -i <interface>
-# scan
-# scan_results
-# add_network
-# # should return: 0
-# set_network 0 ssid "MYSSID"
-# set_network 0 psk "passphrase"
-# enable_network 0
-# save_config
-# quit
+nmtui
 ```
 
 ### Packages to install
