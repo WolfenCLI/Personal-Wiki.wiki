@@ -284,6 +284,11 @@ ctrl_interface=/run/wpa_supplicant
 update_config=1
 ```
 
+Then run:
+```
+wpa_supplicant -B -i _interface_ -c /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
 Connect using:
 ```
 wpa_cli
