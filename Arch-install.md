@@ -143,13 +143,14 @@ mount /dev/sda4 /mnt/home
 
 ### Installing on Drive
 ```
-pacstrap /mnt base base-devel linux linux-firmware vim nano sudo zsh man-db man-pages texinfo dialog wpa_supplicant wireless_tools networkmanager netctl dhcp gcc make
+pacstrap /mnt base base-devel linux linux-headers linux-firmware vim nano sudo zsh man-db man-pages texinfo openssh networkmanager wpa_supplicant wireless_tools netctl dialog dhcp gcc make
 genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
 ### CHROOT and configuration
 ```
 arch-chroot /mnt
+systemctl enable NetworkManager
 ```
 
 #### Time zone
@@ -193,7 +194,7 @@ passwd
 
 ### Bootloader
 ```
-pacman -S grub efibootmgr
+pacman -S grub efibootmgr dosfstools os-prober mtools
 grub-install --target=x86_64-efi /dev/sda
 ```
 
@@ -217,8 +218,13 @@ Choose one from
 xf86-video-amdgpu
 xf86-video-ati
 xf86-video-intel
-xf86-video-vmware
-nvidia
+virtualbox-guest-utils xf86-video-vmware
+nvidia nvidia-utils
+```
+
+For intel or amd:
+```
+pacman -S mesa
 ```
 
 ### Prepare Desktop Environment
