@@ -294,7 +294,7 @@ sudo systemctl enable wpa_supplicant
 
 Connect using:
 ```
-wpa_cli
+wpa_cli -i <interface>
 scan
 scan_results
 add_network
@@ -310,42 +310,6 @@ quit
 ```
 sudo pacman -S wget firefox
 ```
-
-### Configure AwesomeWM
-While logged in as your user  
-From [The official Arch wiki](https://wiki.archlinux.org/index.php/Awesome#Configuration)
-```
-mkdir -p ~/.config/awesome/
-cp /etc/xdg/awesome/rc.lua ~/.config/awesome/
-vim ~/.config/awesome/rc.lua
-touch ~/.config/awesome/autorun.sh
-chmod +x ~/.config/awesome/autorun.sh
-```
-Open `autorun.sh` and add:
-```
-#!/usr/bin/env bash
-
-function run {
-  if ! pgrep -f $1 ;
-  then
-    $@&
-  fi
-}
-
-# Add "run <program> <arguments>" for autostart
-```
-
-### Theming AwesomeWM
-Thanks to [My first Awesome](https://awesomewm.org/doc/api/documentation/07-my-first-awesome.md.html)
-```
-cp /usr/share/awesome/themes/default/theme.lua ~/.config/awesome/
-```
-
-#### Wallpaper
-theme.wallpaper = "/home/wolfencli/Images/background.jpg"
-
-### Or use dotfiles
-
 
 # Ansible
 TODO
