@@ -289,6 +289,7 @@ Then run:
 ```
 sudo usermod -aG wheel <user>
 wpa_supplicant -B -i <interface> -c /etc/wpa_supplicant/wpa_supplicant.conf
+sudo systemctl enable wpa_supplicant
 ```
 
 Connect using:
