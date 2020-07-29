@@ -281,7 +281,8 @@ If you've installed and set `zsh` as shell you will be asked to make a choice, p
 su
 vim /etc/sudoers
 ```
-Scroll until you find `root ALL=(ALL) ALL` (or `/root` to search on vim) and copy the line putting your username instead of root
+Scroll until you find `root ALL=(ALL) ALL` (or `/root` to search on vim) and copy the line putting your username instead of root  
+Alternatively, if you follow this guide and add you user to the wheel group, you can uncomment the line starting with `%wheel`
 
 ### Activate Services
 ```
