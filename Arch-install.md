@@ -270,7 +270,7 @@ you will have to login again to see the changes
 
 ### User creation
 ```
-useradd -m -s /bin/zsh -U wolfencli
+useradd -m -G wheel,video -s /bin/zsh -U wolfencli
 passwd wolfencli
 ```
 Now you can press `ctrl + d` to exit from root and login as `wolfencli`.  
