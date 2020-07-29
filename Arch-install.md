@@ -266,7 +266,8 @@ If you've installed and set `zsh` as shell you will be asked to make a choice, p
 
 ### Sudoers configuration
 ```
-sudo vim /etc/sudoers
+su
+vim /etc/sudoers
 ```
 Scroll until you find `root ALL=(ALL) ALL` (or `/root` to search on vim) and copy the line putting your username instead of root
 
