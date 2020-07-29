@@ -300,5 +300,15 @@ nmtui
 sudo pacman -S wget firefox
 ```
 
+### Touchpad support for tapping
+edit `/etc/X11/xorg.conf.d/70-touchpad-settings.conf` with:
+```
+Section "InputClass"
+    Identifier "Touchpads"
+    MatchIsTouchpad "on"
+    Option "Tapping" "on"
+EndSection
+```
+
 # Ansible
 TODO
