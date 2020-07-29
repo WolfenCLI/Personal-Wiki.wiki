@@ -277,6 +277,18 @@ sudo systemctl enable NetworkManager
 sudo systemctl enable lightdm
 ```
 
+### Wifi
+edit `/etc/wpa_supplicant/wpa_supplicant.conf` with:
+```
+ctrl_interface=/run/wpa_supplicant
+update_config=1
+```
+
+Connect using:
+```
+wpa_cli
+```
+
 ### Packages to install
 ```
 sudo pacman -S wget firefox
