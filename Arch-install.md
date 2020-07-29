@@ -281,6 +281,7 @@ sudo systemctl enable lightdm
 edit `/etc/wpa_supplicant/wpa_supplicant.conf` with:
 ```
 ctrl_interface=/run/wpa_supplicant
+ctrl_interface_group=wheel
 update_config=1
 ```
 
