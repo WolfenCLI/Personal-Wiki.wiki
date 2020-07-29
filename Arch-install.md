@@ -301,6 +301,8 @@ add_network
 set_network 0 ssid "MYSSID"
 set_network 0 psk "passphrase"
 enable_network 0
+save_config
+quit
 ```
 
 ### Packages to install
