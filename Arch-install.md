@@ -143,7 +143,7 @@ mount /dev/sda4 /mnt/home
 
 ### Installing on Drive
 ```
-pacstrap /mnt base base-devel linux linux-headers linux-firmware vim nano sudo zsh man-db man-pages texinfo openssh networkmanager wpa_supplicant wireless_tools netctl dialog dhcpcd gcc make
+pacstrap /mnt base base-devel linux linux-headers linux-firmware
 genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
@@ -190,6 +190,11 @@ vim /etc/hosts
 127.0.0.1	localhost
 ::1		localhost
 192.168.0.105	wolfencli.wolfen wolfencli
+```
+
+### More needed packages
+```
+pacman -S vi vim nano sudo zsh man-db man-pages texinfo openssh networkmanager wpa_supplicant wireless_tools netctl dialog dhcpcd gcc make
 ```
 
 #### Root password
