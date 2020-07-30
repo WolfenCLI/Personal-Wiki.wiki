@@ -309,9 +309,11 @@ sudo pacman -S wget firefox
 edit `/etc/X11/xorg.conf.d/70-touchpad-settings.conf` with:
 ```
 Section "InputClass"
-    Identifier "Touchpads"
-    MatchIsTouchpad "on"
-    Option "Tapping" "on"
+    Identifier                                 "Touchpads"
+    MatchIsTouchpad                            "on"
+    Option          "Tapping"                  "on"
+    Option          "VertScrollDelta"          "-111"
+    Option          "HorizScrollDelta"         "-111"
 EndSection
 ```
 `libinput(4)`
