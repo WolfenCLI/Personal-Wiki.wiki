@@ -302,7 +302,7 @@ nmtui
 
 ### Packages to install
 ```
-sudo pacman -S wget firefox
+sudo pacman -S wget firefox ark
 ```
 
 ### Touchpad support for tapping
