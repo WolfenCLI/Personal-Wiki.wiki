@@ -5,3 +5,10 @@ Usage:
 xev
 ```
 Tells information about key presses including special keys such as `XF86Tools` etc...
+
+### xprop
+Usage:
+```
+xprop
+```
+Gives info about windows in XOrg, used to get window class names for tiling window manager configs
