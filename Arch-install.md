@@ -240,7 +240,7 @@ pacman -S mesa
 
 ### Prepare Desktop Environment
 ```
-pacman -S xorg xfce4 xfce4-goodies awesome lightdm lightdm-gtk-greeter xterm picom alacritty btrfs-progs
+pacman -S xorg mate awesome lightdm lightdm-gtk-greeter xterm picom alacritty btrfs-progs
 ```
 
 ### Get Audio working
