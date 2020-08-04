@@ -13,3 +13,14 @@ Add these arguments to `/etc/default/grub`
 ```
 GRUB_CMDLINE_LINUX="amd_iommu=on iommu=pt"
 ```
+
+Or for systemd (Solus):  
+Mount the boot partition if its not already mounted (Solus ancrypted installation doesn't do that)
+```
+mount /dev/sda1 /boot  # substitute sda1 with whatever the boot partition it
+```
+edit `/boot/loader/loader.conf` as such:
+```
+default ...  # leave as is
+options root="amd_iommu=on iommu=pt"
+```
