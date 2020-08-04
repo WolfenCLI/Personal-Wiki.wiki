@@ -11,6 +11,7 @@ CPU: AMD Ryzen 5 2500U with Radeon Vega Mobile Gfx
 Laptop: HUAWEI Matebook D 14
 
 ## Solution
+Adding `amd_iommu=on iommu=pt` as Kernel parameters at boot
 ### GRUB
 Add these arguments to `/etc/default/grub`
 ```
