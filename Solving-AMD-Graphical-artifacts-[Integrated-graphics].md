@@ -22,5 +22,5 @@ mount /dev/sda1 /boot  # substitute sda1 with whatever the boot partition it
 edit `/boot/loader/loader.conf` as such:
 ```
 default ...  # leave as is
-options root="amd_iommu=on iommu=pt"
+options "amd_iommu=on iommu=pt"
 ```
