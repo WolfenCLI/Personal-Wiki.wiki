@@ -12,3 +12,9 @@ Usage:
 xprop
 ```
 Gives info about windows in XOrg, used to get window class names for tiling window manager configs
+
+### xrandr
+```
+xrandr
+```
+Displays information and configuration
