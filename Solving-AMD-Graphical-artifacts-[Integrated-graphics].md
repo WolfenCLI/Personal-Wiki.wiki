@@ -20,7 +20,7 @@ Mount the boot partition if its not already mounted (Solus ancrypted installatio
 ```
 mount /dev/sda1 /boot  # substitute sda1 with whatever the boot partition it
 ```
-edit `/boot/loader/loader.conf` as such:
+create a new file `/boot/loader/entries/amdfix.conf` as such:
 ```
 default ...  # leave as is
 options amd_iommu=on iommu=pt
