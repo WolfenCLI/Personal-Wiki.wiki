@@ -18,6 +18,8 @@ Add these arguments to `/etc/default/grub`
 GRUB_CMDLINE_LINUX="amd_iommu=on iommu=pt"
 ```
 
+Then run `sudo update-grub`
+
 ### Systemd-boot (Solus, ...)
 Mount the boot partition if its not already mounted (Solus ancrypted installation doesn't do that)
 ```
