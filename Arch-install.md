@@ -318,5 +318,6 @@ EndSection
 ```
 `libinput(4)`
 
-# Ansible
-TODO
+# Script
+Follow this guide all the way UNTIL [the Mounting step](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install#mounting)  
+Then follow the README of my [Arch install Repo](https://github.com/WolfenCLI/arch-install)
