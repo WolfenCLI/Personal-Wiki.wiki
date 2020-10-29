@@ -3,7 +3,7 @@ Welcome to my own personal Wiki. Here I save important or interesting things I l
 * [Arch installation](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install)
   * [Setup](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install#setup)
   * [Install](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install#install)
-  * [Ansible](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install#ansible)
+  * [Script](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install#script)
 * [Situational Commands](https://github.com/WolfenCLI/Personal-Wiki/wiki/Weird-Situational-commands#xev)
 * [AMD integrated Graphics artifacts](https://github.com/WolfenCLI/Personal-Wiki/wiki/Solving-AMD-Graphical-artifacts-%5BIntegrated-graphics%5D)
 * [How to attack ECB encryption](https://github.com/WolfenCLI/Personal-Wiki/wiki/How-to-attack-ECB-encryption)
