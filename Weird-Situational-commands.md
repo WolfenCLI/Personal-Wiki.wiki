@@ -18,3 +18,9 @@ Gives info about windows in XOrg, used to get window class names for tiling wind
 xrandr
 ```
 Displays information and configuration
+
+### certbot
+```
+certbot -h
+```
+Automatic certificate management
