@@ -62,12 +62,13 @@ List all drives:
 ```bash
 fdisk -l
 ```
+For encrypted installs go to [Encrypted Partitioning](https://github.com/WolfenCLI/Personal-Wiki/wiki/Encrypted-Partitioning)  
 Note the one you want to install Arch to (`/dev/sda` for example, without any number at the end).  
 My setup will use the following partitions:  
 
 | Mount Point | Partition | Type                 | File System | Suggested Size |
 |-------------|-----------|----------------------|-------------|----------------|
-| /efi        | /dev/sda1 | EFI System Partition | FAT32       | 260 MiB        |
+| /boot/efi   | /dev/sda1 | EFI System Partition | FAT32       | 512 MiB        |
 | /           | /dev/sda2 | Linux x86-64 root    | btrfs       | 23-32 GiB      |
 | [SWAP]      | /dev/sda3 | Linux Swap           |             | > 512 MiB      |
 | /home       | /dev/sda4 | Linux /home          | EXT4        | The rest       |
