@@ -144,6 +144,7 @@ mount /dev/sda4 /mnt/home
 ```
 
 ### Installing on Drive
+**Add `lvm2` if you're using LVM/Encryption**
 ```
 pacstrap /mnt base base-devel linux linux-headers linux-firmware
 genfstab -U /mnt >> /mnt/etc/fstab
