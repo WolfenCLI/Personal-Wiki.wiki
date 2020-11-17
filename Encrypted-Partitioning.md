@@ -110,12 +110,88 @@ mkswap /dev/mapper/main-swap
 mkfs.ext4 /dev/mapper/main-root
 ```
 
-## ATTENTION
-In the `pacstrap` command, add `lvm2`
-
-Also enable grub cryptodisk:
+# Install Arch
 ```
-echo "GRUB_ENABLE_CRYPTODISK=y" >>/etc/default/grub
+swapon /dev/mapper/main-swap
+
+mount /dev/mapper/main-root /mnt
+
+mkdir /mnt/boot
+mount /dev/sda1 /mnt/boot
+
+pacstrap /mnt linux base base-devel neovim lvm2
+genfstab -U /mnt >> /mnt/etc/fstab
+
+arch-chroot /mnt/
+
+ln -sf /usr/share/zoneinfo/Europe/Rome /etc/localtime
+hwclock --systohc
+
+nvim +/#en_US.UTF-8 /etc/locale.gen
+cat << EOF > /etc/locale.conf
+LANG=en_US.UTF-8
+LANGUAGE=en_US
+LC_TIME=en_US.UTF-8
+LC_MESSAGES=en_US.UTF-8
+EOF
+locale-gen
+
+echo HOSTNAME > /etc/hostname
+
+nvim /etc/hosts
+# Add a table like:
+# 127.0.0.1   localhost
+# ::1         localhost
+# "$STATIC_IP"    "$HOSTNAME"."$DOMAIN" "$HOSTNAME"
+
+# PICK ONE!
+pacman -S --noconfirm amd-ucode
+# pacman -S --noconfirm intel-ucode
+
+# Optional!
+# These are my packages I usually install
+pacman -S --needed --noconfirm wget
+wget https://raw.githubusercontent.com/WolfenCLI/arch-install/master/packages -O /tmp/packages
+pacman -S --needed --noconfirm - < /tmp/packages
+
+# Root password
+passwd
 ```
 
-Also add HOOKS to mkinitcpio [from the wiki](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Configuring_mkinitcpio)
+From the [wiki](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Configuring_mkinitcpio)  
+Add the `keyboard`, `keymap` and `encrypt` hooks to mkinitcpio.conf  
+Also add `lvm2`
+```
+nvim /etc/mkinitcpio.conf
+mkinitcpio -p linux
+```
+
+### Systemd-boot
+```
+bootctl --path=/boot install
+```
+
+[From the wiki](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#LUKS_on_LVM)
+Mark your LVM root UUID from
+```
+blkid -s UUID -o value /dev/main/root
+```
+
+And create `/boot/loader/entries/arch.conf` editing the UUID and amd/intel ucode
+```
+title Arch Linux
+linux /vmlinuz-linux
+initrd /amd-ucode.img
+initrd /initramfs-linux.img
+options cryptdevice=UUID=<root-UUID>:root root=/dev/main/root
+```
+
+Edit `/boot/loader/loader.conf` with:
+```
+default  arch.conf
+timeout  4
+console-mode max
+editor   no
+```
+
+Reboot
