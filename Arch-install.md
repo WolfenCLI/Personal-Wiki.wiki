@@ -56,13 +56,12 @@ timedatectl set-ntp true
 ```
 
 ### Partitions
-(TODO: Encrypted option: https://gitlab.com/jsherman82/notes/blob/master/arch.md#installation-procedure-encrypted-lvm-on-efi)
 I'm gonna assume Arch is going to be the only operating system on the hard drive, if not you will have to skip re-creating a whole partition table and edit the current one you have.  
 List all drives:
 ```bash
 fdisk -l
 ```
-For encrypted installs go to [Encrypted Partitioning](https://github.com/WolfenCLI/Personal-Wiki/wiki/Encrypted-Partitioning)  
+**For encrypted installs** go to [Encrypted Partitioning](https://github.com/WolfenCLI/Personal-Wiki/wiki/Encrypted-Partitioning)  
 Note the one you want to install Arch to (`/dev/sda` for example, without any number at the end).  
 My setup will use the following partitions:  
 
