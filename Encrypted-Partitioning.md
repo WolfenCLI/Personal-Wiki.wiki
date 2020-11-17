@@ -117,3 +117,5 @@ Also enable grub cryptodisk:
 ```
 echo "GRUB_ENABLE_CRYPTODISK=y" >>/etc/default/grub
 ```
+
+Also add HOOKS to mkinitcpio [from the wiki](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Configuring_mkinitcpio)
