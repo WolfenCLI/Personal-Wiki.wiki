@@ -171,10 +171,10 @@ mkinitcpio -p linux
 bootctl --path=/boot install
 ```
 
-[From the wiki](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#LUKS_on_LVM)
-Mark your LVM root UUID from
+[From the wiki](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#LVM_on_LUKS)
+Mark your LVM UUID from
 ```
-blkid -s UUID -o value /dev/main/root
+blkid -s UUID -o value /dev/sda2
 ```
 
 And create `/boot/loader/entries/arch.conf` editing the UUID and amd/intel ucode
@@ -183,7 +183,7 @@ title Arch Linux
 linux /vmlinuz-linux
 initrd /amd-ucode.img
 initrd /initramfs-linux.img
-options cryptdevice=UUID=<root-UUID>:root root=/dev/main/root
+options cryptdevice=UUID=<LVM-UUID>:cryptlvm root=/dev/main/root
 ```
 
 Edit `/boot/loader/loader.conf` with:
