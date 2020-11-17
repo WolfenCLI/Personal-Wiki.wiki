@@ -61,7 +61,7 @@ List all drives:
 ```bash
 fdisk -l
 ```
-**For encrypted installs** go to [Encrypted Partitioning](https://github.com/WolfenCLI/Personal-Wiki/wiki/Encrypted-Partitioning)  
+**For encrypted installs** go to [Encrypted Partitioning](https://github.com/WolfenCLI/Personal-Wiki/wiki/Encrypted-Partitioning) then skip to [mounting](https://github.com/WolfenCLI/Personal-Wiki/wiki/Arch-install#mounting)  
 Note the one you want to install Arch to (`/dev/sda` for example, without any number at the end).  
 My setup will use the following partitions:  
 
