@@ -112,3 +112,8 @@ mkfs.ext4 /dev/mapper/main-root
 
 ## ATTENTION
 In the `pacstrap` command, add `lvm2`
+
+Also enable grub cryptodisk:
+```
+echo "GRUB_ENABLE_CRYPTODISK=y" >>/etc/default/grub
+```
