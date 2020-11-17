@@ -7,7 +7,7 @@ The final result will be the following partition table:
 | /efi        | /dev/sda1             | EFI System Partition | FAT32       | 512 MiB        |
 | [LVM]       | /dev/sda2             | LVM - luks           |             | All the disk   |
 | [SWAP]      | /dev/mapper/main-swap | Linux Swap           |             | > 512 MiB      |
-| /           | /dev/mapper/main-root | Linux x86-64 root    | btrfs       | The rest GiB      |
+| /           | /dev/mapper/main-root | Linux x86-64 root    | EXT4        | The rest GiB      |
 
 ### Steps
 #### Find your disk
@@ -107,7 +107,7 @@ lvdisplay
 #### Format Partitions
 ```
 mkswap /dev/mapper/main-swap
-mkfs.btrfs /dev/mapper/main-root
+mkfs.ext4 /dev/mapper/main-root
 ```
 
 ## ATTENTION
