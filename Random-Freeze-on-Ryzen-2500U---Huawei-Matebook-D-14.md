@@ -11,3 +11,5 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 sudo update-grub
 ```
+
+Good reference: https://unix.stackexchange.com/questions/526162/random-freezes-with-amd-ryzen-on-linux
