@@ -10,6 +10,9 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 # OR FOR NON-ARCH
 
 sudo update-grub
+
+# Also possible if you have grub2
+sudo grub2-mkconfig -o /boot/grub/grub.cfg
 ```
 
 Good reference: https://unix.stackexchange.com/questions/526162/random-freezes-with-amd-ryzen-on-linux  
