@@ -1,6 +1,6 @@
 This line in `/etc/default/grub`:
 ```
-GRUB_CMDLINE_LINUX_DEFAULT="quiet idle=nomwait acpi_backlight=vendor processor.max_cstate=5"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet idle=nomwait acpi_backlight=vendor processor.max_cstate=1"
 ```
 
 And run
